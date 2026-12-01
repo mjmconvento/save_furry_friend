@@ -2,7 +2,7 @@
 # 8.5.x patch, and .github/dependabot.yml ignores php minor/major bumps because
 # moving to 8.6 is a deliberate upgrade (composer.json platform, CI, Rector).
 # composer.json's config.platform.php must never be newer than this tag.
-FROM php:8.5.12-fpm AS base
+FROM php:8.5.13-fpm AS base
 
 # Pinned deliberately: the PECL release must satisfy what composer.lock
 # requires (mongodb/mongodb 2.5.0 requires `ext-mongodb: ^2.5`), and 2.5.5's
